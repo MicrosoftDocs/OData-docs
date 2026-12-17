@@ -84,7 +84,8 @@ It will generate the following metadata document:
 </edmx:Edmx>
 ```
 
-[!Note]: We omit the **function/action** building because it's the same as the non-convention model builder.
+> [!NOTE]
+> We omit the **function/action** building because it's the same as the non-convention model builder.
 
 ### Conventions
 

@@ -40,7 +40,8 @@ semantics, and returns the unique result found or throws exception for ambiguous
 - Most of the case-insensitive support above has been implemented in current ODL version, except for minor bug fixes and
         case-insensitive support for built-in function, which are addressed as part of this task.
 
-[!Note] the above options are also combinatorial, with expected behavior for Uri parsing.
+> [!NOTE]
+> The above options are also combinatorial, with expected behavior for Uri parsing.
 
 In ODL implementation, the primary support for the two options above is the default ODataUriResolver and its derived classes.
 
