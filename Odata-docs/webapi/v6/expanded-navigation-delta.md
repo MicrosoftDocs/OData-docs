@@ -141,9 +141,8 @@ public abstract class Microsoft.OData.Core.ODataDeltaReader
 }
 ```
 
-[!Note]:
-
-The sub state is `ODataReaderState` which is used for normal payloads. The sub state is a complement to the main state in `ODataDeltaReader` to specify the detailed reader state within expanded navigation properties. But the sub state is **ONLY** available and meaningful when the main state is `ODataDeltaReaderState.ExpandedNavigationProperty`. Users can still use the `Item` property to retrieve the current item being read out from an expanded payload.
+> [!NOTE]
+> The sub state is `ODataReaderState` which is used for normal payloads. The sub state is a complement to the main state in `ODataDeltaReader` to specify the detailed reader state within expanded navigation properties. But the sub state is **ONLY** available and meaningful when the main state is `ODataDeltaReaderState.ExpandedNavigationProperty`. Users can still use the `Item` property to retrieve the current item being read out from an expanded payload.
 
 The following sample shows the scaffolding code to read the expanded feeds and entries in a delta payload.
 

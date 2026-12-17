@@ -83,4 +83,5 @@ The result is:
 
 ```
 
-[!Note], this rule also applies to the navigation property key convention binding.
+> [!NOTE]
+> This rule also applies to the navigation property key convention binding.

@@ -27,13 +27,14 @@ Starting ODataLib 7.6.1.beta, OData query options parser supports parsing the fo
 - $select
 - $compute
 
-[!Note] OData spec allows $expand in $select. However, the $expand in $select can be achieved using the $expand and $select. For example:  
-
-```html
-`$select=1($expand=2)` <==> `$select=1&$expand=1/2`
-```
-
-So, in this implementation, $expand in $select is not enabled.
+> [!NOTE]
+> OData spec allows $expand in $select. However, the $expand in $select can be achieved using the $expand and $select. For example:
+>
+> ```html
+> `$select=1($expand=2)` <==> `$select=1&$expand=1/2`
+> ```
+>
+> So, in this implementation, $expand in $select is not enabled.
 
 ## Enabling $select support
 
